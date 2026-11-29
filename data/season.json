@@ -761,6 +761,23 @@
   },
   {
    "pos": 7,
+   "id": 72,
+   "name": "Swansea",
+   "crest": "https://crests.football-data.org/72.png",
+   "p": 18,
+   "w": 9,
+   "d": 3,
+   "l": 6,
+   "gf": 28,
+   "ga": 22,
+   "gd": 6,
+   "pts": 30,
+   "espn": "318",
+   "csv": "Swansea",
+   "form": "WLLDL"
+  },
+  {
+   "pos": 8,
    "id": 69,
    "name": "QPR",
    "crest": "https://crests.football-data.org/69.png",
@@ -777,7 +794,7 @@
    "form": "LDWWD"
   },
   {
-   "pos": 8,
+   "pos": 9,
    "id": 59,
    "name": "Blackburn",
    "crest": "https://crests.football-data.org/59.png",
@@ -794,7 +811,7 @@
    "form": "LLWDW"
   },
   {
-   "pos": 9,
+   "pos": 10,
    "id": 563,
    "name": "West Ham",
    "crest": "https://crests.football-data.org/563.png",
@@ -811,7 +828,7 @@
    "form": "LDLDL"
   },
   {
-   "pos": 10,
+   "pos": 11,
    "id": 356,
    "name": "Sheffield Utd",
    "crest": "https://crests.football-data.org/356.png",
@@ -826,23 +843,6 @@
    "espn": "398",
    "csv": "Sheffield United",
    "form": "WWLWD"
-  },
-  {
-   "pos": 11,
-   "id": 72,
-   "name": "Swansea",
-   "crest": "https://crests.football-data.org/72.png",
-   "p": 17,
-   "w": 8,
-   "d": 3,
-   "l": 6,
-   "gf": 25,
-   "ga": 22,
-   "gd": 3,
-   "pts": 27,
-   "espn": "318",
-   "csv": "Swansea",
-   "form": "WLLDL"
   },
   {
    "pos": 12,
@@ -948,23 +948,6 @@
   },
   {
    "pos": 18,
-   "id": 715,
-   "name": "Cardiff",
-   "crest": "https://crests.football-data.org/715.png",
-   "p": 17,
-   "w": 4,
-   "d": 6,
-   "l": 7,
-   "gf": 28,
-   "ga": 33,
-   "gd": -5,
-   "pts": 18,
-   "espn": "347",
-   "csv": "Cardiff",
-   "form": "LDWLL"
-  },
-  {
-   "pos": 19,
    "id": 384,
    "name": "Millwall",
    "crest": "https://crests.football-data.org/384.png",
@@ -979,6 +962,23 @@
    "espn": "391",
    "csv": "Millwall",
    "form": "WLLLL"
+  },
+  {
+   "pos": 19,
+   "id": 715,
+   "name": "Cardiff",
+   "crest": "https://crests.football-data.org/715.png",
+   "p": 18,
+   "w": 4,
+   "d": 6,
+   "l": 8,
+   "gf": 28,
+   "ga": 36,
+   "gd": -8,
+   "pts": 18,
+   "espn": "347",
+   "csv": "Cardiff",
+   "form": "LDWLL"
   },
   {
    "pos": 20,
@@ -1066,5 +1066,5 @@
    "form": "LLWLL"
   }
  ],
- "updated": "2026-11-28T22:09+00:00"
+ "updated": "2026-11-29T14:21+00:00"
 }

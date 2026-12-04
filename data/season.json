@@ -795,6 +795,40 @@
   },
   {
    "pos": 9,
+   "id": 563,
+   "name": "West Ham",
+   "crest": "https://crests.football-data.org/563.png",
+   "p": 19,
+   "w": 7,
+   "d": 7,
+   "l": 5,
+   "gf": 40,
+   "ga": 26,
+   "gd": 14,
+   "pts": 28,
+   "espn": "371",
+   "csv": "West Ham",
+   "form": "DLDLW"
+  },
+  {
+   "pos": 10,
+   "id": 356,
+   "name": "Sheffield Utd",
+   "crest": "https://crests.football-data.org/356.png",
+   "p": 19,
+   "w": 7,
+   "d": 7,
+   "l": 5,
+   "gf": 28,
+   "ga": 22,
+   "gd": 6,
+   "pts": 28,
+   "espn": "398",
+   "csv": "Sheffield United",
+   "form": "WLWDD"
+  },
+  {
+   "pos": 11,
    "id": 59,
    "name": "Blackburn",
    "crest": "https://crests.football-data.org/59.png",
@@ -809,40 +843,6 @@
    "espn": "365",
    "csv": "Blackburn",
    "form": "LWDWW"
-  },
-  {
-   "pos": 10,
-   "id": 563,
-   "name": "West Ham",
-   "crest": "https://crests.football-data.org/563.png",
-   "p": 18,
-   "w": 7,
-   "d": 6,
-   "l": 5,
-   "gf": 39,
-   "ga": 25,
-   "gd": 14,
-   "pts": 27,
-   "espn": "371",
-   "csv": "West Ham",
-   "form": "DLDLW"
-  },
-  {
-   "pos": 11,
-   "id": 356,
-   "name": "Sheffield Utd",
-   "crest": "https://crests.football-data.org/356.png",
-   "p": 18,
-   "w": 7,
-   "d": 6,
-   "l": 5,
-   "gf": 27,
-   "ga": 21,
-   "gd": 6,
-   "pts": 27,
-   "espn": "398",
-   "csv": "Sheffield United",
-   "form": "WLWDD"
   },
   {
    "pos": 12,
@@ -1066,5 +1066,5 @@
    "form": "LWLLD"
   }
  ],
- "updated": "2026-11-30T17:03+00:00"
+ "updated": "2026-12-04T23:57+00:00"
 }

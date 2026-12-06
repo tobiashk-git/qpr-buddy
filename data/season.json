@@ -1022,14 +1022,14 @@
    "id": 328,
    "name": "Burnley",
    "crest": "https://crests.football-data.org/328.png",
-   "p": 18,
+   "p": 19,
    "w": 2,
-   "d": 8,
+   "d": 9,
    "l": 8,
-   "gf": 25,
-   "ga": 35,
+   "gf": 26,
+   "ga": 36,
    "gd": -10,
-   "pts": 14,
+   "pts": 15,
    "espn": "379",
    "csv": "Burnley",
    "form": "DLDLW"
@@ -1039,14 +1039,14 @@
    "id": 1081,
    "name": "Preston NE",
    "crest": "https://crests.football-data.org/1081.png",
-   "p": 18,
+   "p": 19,
    "w": 3,
-   "d": 4,
+   "d": 5,
    "l": 11,
-   "gf": 19,
-   "ga": 32,
+   "gf": 20,
+   "ga": 33,
    "gd": -13,
-   "pts": 13,
+   "pts": 14,
    "espn": "394",
    "csv": "Preston",
    "form": "LWDWD"
@@ -1069,5 +1069,5 @@
    "form": "LWLLD"
   }
  ],
- "updated": "2026-12-05T22:21+00:00"
+ "updated": "2026-12-06T14:29+00:00"
 }

@@ -678,7 +678,7 @@
    "pts": 41,
    "espn": "380",
    "csv": "Wolves",
-   "form": "DWWDW"
+   "form": "WWDWW"
   },
   {
    "pos": 2,
@@ -695,7 +695,7 @@
    "pts": 39,
    "espn": "369",
    "csv": "Middlesbrough",
-   "form": "DWWLD"
+   "form": "WWLDW"
   },
   {
    "pos": 3,
@@ -712,7 +712,7 @@
    "pts": 39,
    "espn": "383",
    "csv": "West Brom",
-   "form": "WDWWW"
+   "form": "DWWWD"
   },
   {
    "pos": 4,
@@ -729,7 +729,7 @@
    "pts": 38,
    "espn": "336",
    "csv": "Stoke",
-   "form": "WWWLW"
+   "form": "WWLWL"
   },
   {
    "pos": 5,
@@ -746,7 +746,7 @@
    "pts": 33,
    "espn": "392",
    "csv": "Birmingham",
-   "form": "WLWLL"
+   "form": "LWLLD"
   },
   {
    "pos": 6,
@@ -763,7 +763,7 @@
    "pts": 33,
    "espn": "318",
    "csv": "Swansea",
-   "form": "LDLWW"
+   "form": "DLWWL"
   },
   {
    "pos": 7,
@@ -780,7 +780,7 @@
    "pts": 32,
    "espn": "376",
    "csv": "Southampton",
-   "form": "LWDWL"
+   "form": "WDWLD"
   },
   {
    "pos": 8,
@@ -797,7 +797,7 @@
    "pts": 29,
    "espn": "398",
    "csv": "Sheffield United",
-   "form": "LWDDD"
+   "form": "WDDDD"
   },
   {
    "pos": 9,
@@ -814,7 +814,7 @@
    "pts": 29,
    "espn": "334",
    "csv": "QPR",
-   "form": "WWDDL"
+   "form": "WDDLL"
   },
   {
    "pos": 10,
@@ -831,7 +831,7 @@
    "pts": 29,
    "espn": "352",
    "csv": "Wrexham",
-   "form": "DWDWD"
+   "form": "WDWDW"
   },
   {
    "pos": 11,
@@ -848,7 +848,7 @@
    "pts": 29,
    "espn": "385",
    "csv": "Portsmouth",
-   "form": "LDWLL"
+   "form": "DWLLW"
   },
   {
    "pos": 12,
@@ -865,7 +865,7 @@
    "pts": 29,
    "espn": "365",
    "csv": "Blackburn",
-   "form": "WDWWL"
+   "form": "DWWLD"
   },
   {
    "pos": 13,
@@ -882,7 +882,7 @@
    "pts": 28,
    "espn": "371",
    "csv": "West Ham",
-   "form": "LDLWD"
+   "form": "DLWDL"
   },
   {
    "pos": 14,
@@ -899,7 +899,7 @@
    "pts": 28,
    "espn": "381",
    "csv": "Norwich",
-   "form": "WWDDD"
+   "form": "WDDDD"
   },
   {
    "pos": 15,
@@ -916,7 +916,7 @@
    "pts": 27,
    "espn": "358",
    "csv": "Bolton",
-   "form": "LDLWW"
+   "form": "DLWWW"
   },
   {
    "pos": 16,
@@ -933,7 +933,7 @@
    "pts": 23,
    "espn": "372",
    "csv": "Charlton",
-   "form": "WLWLW"
+   "form": "LWLWL"
   },
   {
    "pos": 17,
@@ -950,7 +950,7 @@
    "pts": 22,
    "espn": "391",
    "csv": "Millwall",
-   "form": "LLLLW"
+   "form": "LLLWD"
   },
   {
    "pos": 18,
@@ -967,7 +967,7 @@
    "pts": 22,
    "espn": "347",
    "csv": "Cardiff",
-   "form": "WLLLW"
+   "form": "LLLWD"
   },
   {
    "pos": 19,
@@ -984,7 +984,7 @@
    "pts": 19,
    "espn": "314",
    "csv": "Lincoln",
-   "form": "LLLDL"
+   "form": "LLDLW"
   },
   {
    "pos": 20,
@@ -1001,7 +1001,7 @@
    "pts": 19,
    "espn": "333",
    "csv": "Bristol City",
-   "form": "LLDLL"
+   "form": "LDLLL"
   },
   {
    "pos": 21,
@@ -1018,7 +1018,7 @@
    "pts": 17,
    "espn": "395",
    "csv": "Watford",
-   "form": "DLLDL"
+   "form": "LLDLD"
   },
   {
    "pos": 22,
@@ -1035,7 +1035,7 @@
    "pts": 16,
    "espn": "379",
    "csv": "Burnley",
-   "form": "LDLWD"
+   "form": "DLWDD"
   },
   {
    "pos": 23,
@@ -1052,7 +1052,7 @@
    "pts": 15,
    "espn": "374",
    "csv": "Derby",
-   "form": "WLLDD"
+   "form": "LLDDW"
   },
   {
    "pos": 24,
@@ -1069,8 +1069,8 @@
    "pts": 14,
    "espn": "394",
    "csv": "Preston",
-   "form": "WDWDD"
+   "form": "DWDDL"
   }
  ],
- "updated": "2026-12-09T22:32+00:00"
+ "updated": "2026-12-10T20:58+00:00"
 }

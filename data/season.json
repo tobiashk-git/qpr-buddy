@@ -784,6 +784,23 @@
   },
   {
    "pos": 8,
+   "id": 60,
+   "name": "Bolton",
+   "crest": "https://crests.football-data.org/60.png",
+   "p": 21,
+   "w": 9,
+   "d": 3,
+   "l": 9,
+   "gf": 32,
+   "ga": 37,
+   "gd": -5,
+   "pts": 30,
+   "espn": "358",
+   "csv": "Bolton",
+   "form": "DLWWW"
+  },
+  {
+   "pos": 9,
    "id": 356,
    "name": "Sheffield Utd",
    "crest": "https://crests.football-data.org/356.png",
@@ -800,7 +817,7 @@
    "form": "WDDDD"
   },
   {
-   "pos": 9,
+   "pos": 10,
    "id": 69,
    "name": "QPR",
    "crest": "https://crests.football-data.org/69.png",
@@ -817,24 +834,24 @@
    "form": "WDDLL"
   },
   {
-   "pos": 10,
+   "pos": 11,
    "id": 404,
    "name": "Wrexham",
    "crest": "https://crests.football-data.org/404.png",
-   "p": 20,
+   "p": 21,
    "w": 7,
    "d": 8,
-   "l": 5,
+   "l": 6,
    "gf": 24,
-   "ga": 22,
-   "gd": 2,
+   "ga": 23,
+   "gd": 1,
    "pts": 29,
    "espn": "352",
    "csv": "Wrexham",
    "form": "WDWDW"
   },
   {
-   "pos": 11,
+   "pos": 12,
    "id": 325,
    "name": "Portsmouth",
    "crest": "https://crests.football-data.org/325.png",
@@ -851,7 +868,7 @@
    "form": "DWLLW"
   },
   {
-   "pos": 12,
+   "pos": 13,
    "id": 59,
    "name": "Blackburn",
    "crest": "https://crests.football-data.org/59.png",
@@ -868,7 +885,7 @@
    "form": "DWWLD"
   },
   {
-   "pos": 13,
+   "pos": 14,
    "id": 563,
    "name": "West Ham",
    "crest": "https://crests.football-data.org/563.png",
@@ -885,7 +902,7 @@
    "form": "DLWDL"
   },
   {
-   "pos": 14,
+   "pos": 15,
    "id": 68,
    "name": "Norwich",
    "crest": "https://crests.football-data.org/68.png",
@@ -900,23 +917,6 @@
    "espn": "381",
    "csv": "Norwich",
    "form": "WDDDD"
-  },
-  {
-   "pos": 15,
-   "id": 60,
-   "name": "Bolton",
-   "crest": "https://crests.football-data.org/60.png",
-   "p": 20,
-   "w": 8,
-   "d": 3,
-   "l": 9,
-   "gf": 31,
-   "ga": 37,
-   "gd": -6,
-   "pts": 27,
-   "espn": "358",
-   "csv": "Bolton",
-   "form": "DLWWW"
   },
   {
    "pos": 16,
@@ -1072,5 +1072,5 @@
    "form": "DWDDL"
   }
  ],
- "updated": "2026-12-11T10:56+00:00"
+ "updated": "2026-12-12T04:18+00:00"
 }

@@ -380,7 +380,7 @@
   },
   {
    "id": 562051,
-   "utc": "2027-01-01T12:00:00Z",
+   "utc": "2027-01-01T15:00:00Z",
    "status": "SCHEDULED",
    "matchday": 25,
    "competition": "Championship",
@@ -393,7 +393,7 @@
   },
   {
    "id": 562068,
-   "utc": "2027-01-16T12:00:00Z",
+   "utc": "2027-01-16T12:30:00Z",
    "status": "SCHEDULED",
    "matchday": 26,
    "competition": "Championship",
@@ -406,7 +406,7 @@
   },
   {
    "id": 562076,
-   "utc": "2027-01-23T12:00:00Z",
+   "utc": "2027-01-23T12:30:00Z",
    "status": "SCHEDULED",
    "matchday": 27,
    "competition": "Championship",
@@ -419,7 +419,7 @@
   },
   {
    "id": 562092,
-   "utc": "2027-01-26T12:00:00Z",
+   "utc": "2027-01-26T19:45:00Z",
    "status": "SCHEDULED",
    "matchday": 28,
    "competition": "Championship",
@@ -432,7 +432,7 @@
   },
   {
    "id": 562102,
-   "utc": "2027-01-29T12:00:00Z",
+   "utc": "2027-01-29T20:00:00Z",
    "status": "SCHEDULED",
    "matchday": 29,
    "competition": "Championship",
@@ -445,7 +445,7 @@
   },
   {
    "id": 562114,
-   "utc": "2027-02-06T12:00:00Z",
+   "utc": "2027-02-06T15:00:00Z",
    "status": "SCHEDULED",
    "matchday": 30,
    "competition": "Championship",
@@ -458,7 +458,7 @@
   },
   {
    "id": 562122,
-   "utc": "2027-02-13T12:00:00Z",
+   "utc": "2027-02-13T15:00:00Z",
    "status": "SCHEDULED",
    "matchday": 31,
    "competition": "Championship",
@@ -471,7 +471,7 @@
   },
   {
    "id": 562140,
-   "utc": "2027-02-16T12:00:00Z",
+   "utc": "2027-02-16T19:45:00Z",
    "status": "SCHEDULED",
    "matchday": 32,
    "competition": "Championship",
@@ -484,7 +484,7 @@
   },
   {
    "id": 562149,
-   "utc": "2027-02-20T12:00:00Z",
+   "utc": "2027-02-20T15:00:00Z",
    "status": "SCHEDULED",
    "matchday": 33,
    "competition": "Championship",
@@ -497,7 +497,7 @@
   },
   {
    "id": 562157,
-   "utc": "2027-02-27T12:00:00Z",
+   "utc": "2027-02-27T12:30:00Z",
    "status": "SCHEDULED",
    "matchday": 34,
    "competition": "Championship",
@@ -510,7 +510,7 @@
   },
   {
    "id": 562173,
-   "utc": "2027-03-02T12:00:00Z",
+   "utc": "2027-03-02T19:45:00Z",
    "status": "SCHEDULED",
    "matchday": 35,
    "competition": "Championship",
@@ -523,7 +523,7 @@
   },
   {
    "id": 562189,
-   "utc": "2027-03-06T12:00:00Z",
+   "utc": "2027-03-06T15:00:00Z",
    "status": "SCHEDULED",
    "matchday": 36,
    "competition": "Championship",
@@ -536,7 +536,7 @@
   },
   {
    "id": 562197,
-   "utc": "2027-03-13T12:00:00Z",
+   "utc": "2027-03-13T15:00:00Z",
    "status": "SCHEDULED",
    "matchday": 37,
    "competition": "Championship",
@@ -549,7 +549,7 @@
   },
   {
    "id": 562207,
-   "utc": "2027-03-16T12:00:00Z",
+   "utc": "2027-03-16T19:45:00Z",
    "status": "SCHEDULED",
    "matchday": 38,
    "competition": "Championship",
@@ -562,7 +562,7 @@
   },
   {
    "id": 562220,
-   "utc": "2027-03-20T12:00:00Z",
+   "utc": "2027-03-20T15:00:00Z",
    "status": "SCHEDULED",
    "matchday": 39,
    "competition": "Championship",
@@ -575,7 +575,7 @@
   },
   {
    "id": 562239,
-   "utc": "2027-04-03T12:00:00Z",
+   "utc": "2027-04-03T14:00:00Z",
    "status": "SCHEDULED",
    "matchday": 40,
    "competition": "Championship",
@@ -588,7 +588,7 @@
   },
   {
    "id": 562244,
-   "utc": "2027-04-06T12:00:00Z",
+   "utc": "2027-04-06T18:45:00Z",
    "status": "SCHEDULED",
    "matchday": 41,
    "competition": "Championship",
@@ -601,7 +601,7 @@
   },
   {
    "id": 562259,
-   "utc": "2027-04-10T12:00:00Z",
+   "utc": "2027-04-10T14:00:00Z",
    "status": "SCHEDULED",
    "matchday": 42,
    "competition": "Championship",
@@ -614,7 +614,7 @@
   },
   {
    "id": 562271,
-   "utc": "2027-04-17T12:00:00Z",
+   "utc": "2027-04-17T14:00:00Z",
    "status": "SCHEDULED",
    "matchday": 43,
    "competition": "Championship",
@@ -627,7 +627,7 @@
   },
   {
    "id": 562287,
-   "utc": "2027-04-21T12:00:00Z",
+   "utc": "2027-04-21T18:45:00Z",
    "status": "SCHEDULED",
    "matchday": 44,
    "competition": "Championship",
@@ -640,7 +640,7 @@
   },
   {
    "id": 562295,
-   "utc": "2027-04-24T12:00:00Z",
+   "utc": "2027-04-24T14:00:00Z",
    "status": "SCHEDULED",
    "matchday": 45,
    "competition": "Championship",
@@ -653,7 +653,7 @@
   },
   {
    "id": 562301,
-   "utc": "2027-05-01T12:00:00Z",
+   "utc": "2027-05-01T11:30:00Z",
    "status": "SCHEDULED",
    "matchday": 46,
    "competition": "Championship",
@@ -1075,5 +1075,5 @@
    "form": "WDDLL"
   }
  ],
- "updated": "2026-12-14T22:53+00:00"
+ "updated": "2026-12-16T01:20+00:00"
 }

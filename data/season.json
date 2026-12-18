@@ -702,6 +702,23 @@
   },
   {
    "pos": 3,
+   "id": 74,
+   "name": "West Brom",
+   "crest": "https://crests.football-data.org/74.png",
+   "p": 22,
+   "w": 12,
+   "d": 6,
+   "l": 4,
+   "gf": 34,
+   "ga": 20,
+   "gd": 14,
+   "pts": 42,
+   "espn": "383",
+   "csv": "West Brom",
+   "form": "WWWDL"
+  },
+  {
+   "pos": 4,
    "id": 70,
    "name": "Stoke",
    "crest": "https://crests.football-data.org/70.png",
@@ -716,23 +733,6 @@
    "espn": "336",
    "csv": "Stoke",
    "form": "WLWLW"
-  },
-  {
-   "pos": 4,
-   "id": 74,
-   "name": "West Brom",
-   "crest": "https://crests.football-data.org/74.png",
-   "p": 21,
-   "w": 11,
-   "d": 6,
-   "l": 4,
-   "gf": 32,
-   "ga": 20,
-   "gd": 12,
-   "pts": 39,
-   "espn": "383",
-   "csv": "West Brom",
-   "form": "WWWDL"
   },
   {
    "pos": 5,
@@ -790,13 +790,13 @@
    "id": 356,
    "name": "Sheffield Utd",
    "crest": "https://crests.football-data.org/356.png",
-   "p": 21,
+   "p": 22,
    "w": 8,
    "d": 8,
-   "l": 5,
+   "l": 6,
    "gf": 33,
-   "ga": 24,
-   "gd": 9,
+   "ga": 26,
+   "gd": 7,
    "pts": 32,
    "espn": "398",
    "csv": "Sheffield United",
@@ -1075,5 +1075,5 @@
    "form": "WDDLL"
   }
  ],
- "updated": "2026-12-17T18:29+00:00"
+ "updated": "2026-12-18T22:52+00:00"
 }

@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "title": "Pick of the stats: QPR v Bristol City",
+   "summary": "BBC Sport highlights some of the key stats and facts for the Championship match between QPR and Bristol City on Boxing Day.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cme33wdq5qeko",
+   "source": "BBC Sport",
+   "date": "2026-12-24T08:22:29+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3577/live/9e31e900-fedb-11f1-83aa-1be806eb3ef7.png"
+  },
+  {
    "title": "QPR captain Dunne has ankle surgery",
    "summary": "QPR captain Jimmy Dunne reveals he has undergone surgery on an ankle injury and will be out until March",
    "link": "https://www.bbc.co.uk/sport/football/articles/cw1448kmkv6po",
@@ -183,15 +191,7 @@
    "source": "BBC Sport",
    "date": "2026-11-19T12:36:31+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0079/live/93457630-e35e-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "title": "Pick of the stats: Millwall v Queens Park Rangers",
-   "summary": "BBC Sport highlights some of the key stats and facts for the Championship match between Millwall and Queens Park Rangers.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c8kgkyg6k2n1o",
-   "source": "BBC Sport",
-   "date": "2026-11-19T09:22:46+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7061/live/fbe41760-e3f8-11f1-99a1-253766e7ad8b.png"
   }
  ],
- "updated": "2026-12-22T19:56+00:00"
+ "updated": "2026-12-24T12:35+00:00"
 }

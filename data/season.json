@@ -748,13 +748,13 @@
    "id": 332,
    "name": "Birmingham",
    "crest": "https://crests.football-data.org/332.png",
-   "p": 23,
+   "p": 24,
    "w": 11,
    "d": 6,
-   "l": 6,
-   "gf": 39,
-   "ga": 26,
-   "gd": 13,
+   "l": 7,
+   "gf": 42,
+   "ga": 30,
+   "gd": 12,
    "pts": 39,
    "espn": "392",
    "csv": "Birmingham",
@@ -762,6 +762,23 @@
   },
   {
    "pos": 6,
+   "id": 563,
+   "name": "West Ham",
+   "crest": "https://crests.football-data.org/563.png",
+   "p": 24,
+   "w": 10,
+   "d": 8,
+   "l": 6,
+   "gf": 48,
+   "ga": 29,
+   "gd": 19,
+   "pts": 38,
+   "espn": "371",
+   "csv": "West Ham",
+   "form": "DLWWD"
+  },
+  {
+   "pos": 7,
    "id": 72,
    "name": "Swansea",
    "crest": "https://crests.football-data.org/72.png",
@@ -778,7 +795,7 @@
    "form": "WLDDD"
   },
   {
-   "pos": 7,
+   "pos": 8,
    "id": 68,
    "name": "Norwich",
    "crest": "https://crests.football-data.org/68.png",
@@ -795,7 +812,7 @@
    "form": "DDDWD"
   },
   {
-   "pos": 8,
+   "pos": 9,
    "id": 356,
    "name": "Sheffield Utd",
    "crest": "https://crests.football-data.org/356.png",
@@ -812,34 +829,17 @@
    "form": "DDWLW"
   },
   {
-   "pos": 9,
-   "id": 563,
-   "name": "West Ham",
-   "crest": "https://crests.football-data.org/563.png",
-   "p": 23,
-   "w": 9,
-   "d": 8,
-   "l": 6,
-   "gf": 45,
-   "ga": 29,
-   "gd": 16,
-   "pts": 35,
-   "espn": "371",
-   "csv": "West Ham",
-   "form": "DLWWD"
-  },
-  {
    "pos": 10,
    "id": 340,
    "name": "Southampton",
    "crest": "https://crests.football-data.org/340.png",
-   "p": 23,
+   "p": 24,
    "w": 11,
    "d": 6,
-   "l": 6,
+   "l": 7,
    "gf": 41,
-   "ga": 29,
-   "gd": 12,
+   "ga": 32,
+   "gd": 9,
    "pts": 35,
    "espn": "376",
    "csv": "Southampton",
@@ -915,6 +915,23 @@
   },
   {
    "pos": 15,
+   "id": 715,
+   "name": "Cardiff",
+   "crest": "https://crests.football-data.org/715.png",
+   "p": 24,
+   "w": 8,
+   "d": 7,
+   "l": 9,
+   "gf": 44,
+   "ga": 45,
+   "gd": -1,
+   "pts": 31,
+   "espn": "347",
+   "csv": "Cardiff",
+   "form": "WDWWL"
+  },
+  {
+   "pos": 16,
    "id": 384,
    "name": "Millwall",
    "crest": "https://crests.football-data.org/384.png",
@@ -931,7 +948,7 @@
    "form": "WDDDW"
   },
   {
-   "pos": 16,
+   "pos": 17,
    "id": 325,
    "name": "Portsmouth",
    "crest": "https://crests.football-data.org/325.png",
@@ -946,23 +963,6 @@
    "espn": "385",
    "csv": "Portsmouth",
    "form": "LWLLD"
-  },
-  {
-   "pos": 17,
-   "id": 715,
-   "name": "Cardiff",
-   "crest": "https://crests.football-data.org/715.png",
-   "p": 23,
-   "w": 7,
-   "d": 7,
-   "l": 9,
-   "gf": 40,
-   "ga": 42,
-   "gd": -2,
-   "pts": 28,
-   "espn": "347",
-   "csv": "Cardiff",
-   "form": "WDWWL"
   },
   {
    "pos": 18,
@@ -1084,5 +1084,5 @@
    "form": "DLLDD"
   }
  ],
- "updated": "2026-12-29T21:51+00:00"
+ "updated": "2026-12-30T12:55+00:00"
 }

@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "title": "Quiz: How well do you remember the Championship in 2026?",
+   "summary": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o",
+   "source": "BBC Sport",
+   "date": "2026-12-30T12:18:13+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8a1/live/3b5c08a0-f9ff-11f1-8fa1-a54610e984de.jpg"
+  },
+  {
    "title": "Pick of the stats: Swansea City v QPR",
    "summary": "BBC Sport highlights some of the key stats and facts for the Championship match between Swansea City and QPR",
    "link": "https://www.bbc.co.uk/sport/football/articles/ck988yv24mngo",
@@ -183,15 +191,7 @@
    "source": "BBC Sport",
    "date": "2026-11-21T18:40:17+00:00",
    "image": null
-  },
-  {
-   "title": "Carabao Cup to kick-off 2027-28 EFL season",
-   "summary": "The EFL releases the start dates for the 2027-28 season",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cv36gw8jng8jo",
-   "source": "BBC Sport",
-   "date": "2026-11-20T11:33:16+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4bd0/live/d861c990-e4ca-11f1-99b6-a35a62fa4264.jpg"
   }
  ],
- "updated": "2026-12-29T21:51+00:00"
+ "updated": "2026-12-30T12:55+00:00"
 }
